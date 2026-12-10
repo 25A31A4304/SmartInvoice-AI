@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root { --navy:#0b1e3a; }
+html { scroll-behavior:smooth; }
+body { font-family: Inter, ui-sans-system, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background:#f4f6fa; color:#0f172a; }
+::-webkit-scrollbar { width:8px; height:8px; }
+::-webkit-scrollbar-thumb { background:#cbd5e1; border-radius:99px; }
+::-webkit-scrollbar-track { background:transparent; }
+@keyframes fadeUp { from { opacity:0; transform:translateY(10px);} to { opacity:1; transform:none;} }
+@keyframes pulseDot { 0%,100%{opacity:1} 50%{opacity:.35} }
+@keyframes shimmer { from { background-position: 200% 0;} to { background-position:-200% 0;} }
+.anim-up { animation: fadeUp .45s ease both; }
+.anim-dot { animation: pulseDot 1.2s ease infinite; }
+input[type="date"]::-webkit-calendar-picker-indicator { cursor:pointer; opacity:.55; }
+@media print { body * { visibility:hidden; } #print-area, #print-area * { visibility:visible; } #print-area { position:absolute; inset:0; } }
